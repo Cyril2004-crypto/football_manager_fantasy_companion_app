@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184772894713",
+    "project_id": "football-fantasy-manager-a6060",
+    "storage_bucket": "football-fantasy-manager-a6060.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184772894713:android:dc84eb3db5c8673731a728",
+        "android_client_info": {
+          "package_name": "com.example.football_manager_fantasy_companion_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxu0Fpqf_j-ti6fEQOTwVZcTU_gceGUtg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
